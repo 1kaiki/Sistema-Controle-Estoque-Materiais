@@ -1,22 +1,22 @@
-# Sistema de Controle de Estoque de Materiais
+# Material Inventory Control System
 
-Sistema em Python, executado no terminal, para controlar o estoque de materiais: cadastro, entradas e saídas, edição, busca e um relatório com o valor total do estoque e alertas de estoque baixo.
+A terminal application in Python for managing a material inventory: register items, record stock in and out, edit, search and generate a report with the total inventory value and low-stock alerts.
 
-> Projeto final da disciplina de Programação para Engenharia do curso de Engenharia de Software, UNISATC.
+> Final project for the Programming for Engineering course in the Software Engineering degree at UNISATC (2026). The program's interface is in Portuguese.
 
-## Funcionalidades
+## Features
 
-- **Cadastrar material** com nome, categoria, quantidade, preço e unidade de medida, sem permitir nomes repetidos
-- **Listar** todos os materiais cadastrados
-- **Buscar** um material pelo nome (sem diferenciar maiúsculas e minúsculas)
-- **Registrar entrada e saída** de estoque, com validação para a saída não passar do saldo disponível
-- **Atualizar** preço, nome, quantidade ou categoria de um material
-- **Remover** um material do estoque
-- **Relatório do estoque** com o total de materiais, o valor total em estoque (quantidade × preço) e alertas para materiais com menos de 10 unidades
+- **Register materials** with name, category, quantity, price and unit of measure, without allowing duplicate names
+- **List** all registered materials
+- **Search** a material by name (case-insensitive)
+- **Record stock in and out**, with validation so outgoing stock never exceeds the available balance
+- **Update** a material's price, name, quantity or category
+- **Remove** a material from the inventory
+- **Inventory report** with the number of materials, the total inventory value (quantity × price) and alerts for materials with fewer than 10 units
 
-Todos os campos são validados: nome obrigatório, quantidade e preço não podem ser negativos.
+Every field is validated: name is required, and quantity and price cannot be negative.
 
-## Exemplo de uso
+## Sample usage
 
 ```
 =============MENU PRINCIPAL=============
@@ -29,7 +29,7 @@ Todos os campos são validados: nome obrigatório, quantidade e preço não pode
 Digite qual opção você deseja:
 ```
 
-Menu de edição do estoque:
+Edit inventory menu:
 
 ```
 -----------MENU EDITAR ESTOQUE------------
@@ -40,14 +40,14 @@ Menu de edição do estoque:
 0 - Sair
 ```
 
-## Tecnologias
+## Tech stack
 
-- Python 3.10 ou mais novo (usa `match`/`case`)
-- Listas e dicionários para guardar os materiais em memória
+- Python 3.10 or newer (uses `match`/`case`)
+- Lists and dictionaries to keep the materials in memory
 
-## Como rodar
+## How to run
 
-Pré-requisito: Python 3.10 ou mais novo instalado.
+Requirement: Python 3.10 or newer.
 
 ```bash
 git clone https://github.com/1kaiki/Sistema-Controle-Estoque-Materiais.git
@@ -55,8 +55,8 @@ cd Sistema-Controle-Estoque-Materiais
 python main.py
 ```
 
-Os dados ficam em memória enquanto o programa está aberto e são perdidos ao sair.
+Data is kept in memory while the program is running and is lost when it closes.
 
-## Autor
+## Author
 
-Kaiki Mariano
+**Kaiki Pereira Mariano**: [LinkedIn](https://www.linkedin.com/in/kaiki-mariano) · [GitHub](https://github.com/1kaiki)
